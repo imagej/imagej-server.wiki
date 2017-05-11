@@ -1,5 +1,3 @@
-# Rationale
-
 To provide easy-to-use and highly reusable image processing functionalities is a [central goal of ImageJ](https://imagej.net/Ops). As a result, the components of ImageJ are [modular](https://imagej.net/Architecture#Modularity), to make them easily accessible from other Java programs. However, for programs written in other languages besides Java, the interaction becomes complicated. In order to mitigate this problem, this RESTful image server is offered as a
 universal interfacing layer.
 
